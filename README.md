@@ -65,11 +65,11 @@ CREATE TABLE IF NOT EXISTS products (
 
 ### Database credentials (configured in `product-service`)
 
-| Setting  | Value      |
-|----------|------------|
+| Setting  | Value                                      |
+|----------|--------------------------------------------|
 | URL      | `jdbc:postgresql://localhost:5432/demo_db` |
-| Username | `postgres` |
-| Password | `Psql@123` |
+| Username | `postgres`                                 |
+| Password | `Your_password`                            |
 
 Update `product-service/src/main/resources/application.yml` if your credentials differ.
 
